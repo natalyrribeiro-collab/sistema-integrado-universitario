@@ -1,0 +1,22 @@
+
+name: Validacao do projeto
+
+on:
+  push:
+    branches: [develop]
+  pull_request:
+    branches: [develop]
+
+jobs:
+  validar-arquivos:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar codigo
+        uses: actions/checkout@v4
+
+      - name: Verificar arquivos principais
+        run: |
+          test -f README.md
+          test -f matricula-online.md
+          echo "Arquivos principais encontrados com sucesso."
