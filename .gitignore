@@ -1,0 +1,13 @@
+# Arquivos temporários do Windows
+Thumbs.db
+Desktop.ini
+
+# Arquivos temporários do macOS
+.DS_Store
+
+# Configurações de editores
+.vscode/
+.idea/
+
+# Logs
+*.log
