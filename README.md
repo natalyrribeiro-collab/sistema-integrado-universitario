@@ -1,2 +1,50 @@
-# sistema-integrado-universitario
-Trabalho acadêmico de Git Flow e Gerência de Configuração
+
+# Sistema Integrado Universitário
+
+Trabalho acadêmico de Git Flow e Gerência de Configuração.
+
+## Objetivo
+
+Demonstrar a utilização do Git e GitHub no desenvolvimento e gerenciamento de um projeto de sistema universitário.
+
+## Funcionalidades documentadas
+
+- Matrícula online.
+- Consulta de disciplinas disponíveis.
+- Definição de regras de negócio.
+- Organização das funcionalidades do sistema.
+
+## Estrutura do repositório
+
+- `README.md`: apresentação e documentação geral.
+- `matricula-online.md`: documentação das regras de matrícula.
+- `consulta-disciplinas.md`: documentação da consulta de disciplinas.
+- `.github/workflows/`: arquivos de automação do GitHub Actions.
+
+## Estratégia de branches
+
+- `main`: versão principal e estável.
+- `develop`: integração das funcionalidades.
+- `feature/*`: desenvolvimento de novas funcionalidades.
+
+As funcionalidades são desenvolvidas em branches próprias e integradas à `develop` por meio de Pull Requests.
+
+## Integração contínua
+
+O projeto utiliza GitHub Actions para executar validações automáticas dos arquivos principais em eventos de push e Pull Request.
+
+## Colaboração e rastreabilidade
+
+O projeto utiliza:
+
+- Commits com mensagens descritivas.
+- Issues para organizar atividades.
+- Pull Requests para integrar alterações.
+- Histórico de alterações para rastreabilidade.
+
+## Tecnologias e ferramentas
+
+- Git
+- GitHub
+- GitHub Actions
+- Markdown
