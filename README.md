@@ -48,3 +48,7 @@ O projeto utiliza:
 - GitHub
 - GitHub Actions
 - Markdown
+
+## Teste de fluxo de trabalho
+
+Alteração realizada na branch feature/teste-workflow para testar o fluxo de branches, commits e Pull Requests do GitHub.
