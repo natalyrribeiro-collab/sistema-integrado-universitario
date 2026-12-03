@@ -52,3 +52,12 @@ O projeto utiliza:
 ## Teste de fluxo de trabalho
 
 Alteração realizada na branch feature/teste-workflow para testar o fluxo de branches, commits e Pull Requests do GitHub.
+
+## Preparação da versão 2.3.0
+
+Versão em fase de finalização.
+
+Nesta etapa são realizados os ajustes finais,
+a conferência da documentação e a preparação
+para integração com a versão principal.
+
