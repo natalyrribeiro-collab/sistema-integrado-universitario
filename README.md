@@ -61,3 +61,6 @@ Nesta etapa são realizados os ajustes finais,
 a conferência da documentação e a preparação
 para integração com a versão principal.
 
+## Hotfix 2.3.1 — Correção urgente
+
+Correção de um problema identificado após a publicação da versão 2.3.0.
